@@ -207,6 +207,14 @@ $checkbox-margin: 7px 2px 7px 0px;
     box-shadow: none;
   }
 
+  // Checkboxes have no start margin, so in this scrollable list
+  // (overflow: auto) they touch the left edge, and their left border gets
+  // clipped when the list is placed at a fractional pixel position
+  // (e.g. a dialog centered in a window with an odd width).
+  #users_for_watcher {
+    padding-inline-start: 2px;
+  }
+
   .pagination:not(.contextual.next-prev-links .pagination) ul.pages li {
     border-color: $color-button-border;
     background: $color-button-bg;

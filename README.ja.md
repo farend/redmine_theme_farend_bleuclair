@@ -46,10 +46,10 @@ $ git clone -b v2.0.3 https://github.com/farend/redmine_theme_farend_bleuclair.g
 
 #### Redmine 6.0 の場合
 
-`redmine6.0`タグから取得して `themes/bleuclair` ディレクトリに配置してください。
+`v1.1.1`タグから取得して `themes/bleuclair` ディレクトリに配置してください。
 
 ```bash
-$ git clone -b redmine6.0 https://github.com/farend/redmine_theme_farend_bleuclair.git themes/bleuclair
+$ git clone -b v1.1.1 https://github.com/farend/redmine_theme_farend_bleuclair.git themes/bleuclair
 ```
 
 #### Redmine 5.0, 5.1 の場合

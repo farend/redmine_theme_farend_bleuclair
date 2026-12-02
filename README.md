@@ -47,10 +47,10 @@ $ git clone -b v2.0.3 https://github.com/farend/redmine_theme_farend_bleuclair.g
 
 #### For Redmine 6.0
 
-Clone from the `redmine6.0` tag and place it in the `themes/bleuclair` directory.
+Clone from the `v1.1.1` tag and place it in the `themes/bleuclair` directory.
 
 ```bash
-$ git clone -b redmine6.0 https://github.com/farend/redmine_theme_farend_bleuclair.git themes/bleuclair
+$ git clone -b v1.1.1 https://github.com/farend/redmine_theme_farend_bleuclair.git themes/bleuclair
 ```
 
 #### For Redmine 5.0, 5.1

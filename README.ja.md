@@ -36,12 +36,20 @@ $ git clone -b [バージョンのタグ（例: v2.0.0）] > https://github.com/
 
 Gitコマンドが利用できない場合は、[Releases](https://github.com/farend/redmine_theme_farend_bleuclair/releases) よりzipファイルまたはtar.gzファイルをダウンロードし、展開して配置してください。
 
-#### Redmine 6.0 の場合
+#### Redmine 6.1, 7.0 の場合
 
-`redmine6.0`タグから取得して `themes/bleuclair` ディレクトリに配置してください。
+`v2.0.3`タグから取得して `themes/bleuclair` ディレクトリに配置してください。
 
 ```bash
-$ git clone -b redmine6.0 https://github.com/farend/redmine_theme_farend_bleuclair.git themes/bleuclair
+$ git clone -b v2.0.3 https://github.com/farend/redmine_theme_farend_bleuclair.git themes/bleuclair
+```
+
+#### Redmine 6.0 の場合
+
+`v1.1.1`タグから取得して `themes/bleuclair` ディレクトリに配置してください。
+
+```bash
+$ git clone -b v1.1.1 https://github.com/farend/redmine_theme_farend_bleuclair.git themes/bleuclair
 ```
 
 #### Redmine 5.0, 5.1 の場合
@@ -70,6 +78,17 @@ $ npm run start:dev
 $ # debug
 $ npm run build
 ```
+
+## Releasing
+
+`master`ブランチは開発に使用され、`stable`ブランチはリリースに使用されます。
+
+1. すべてのテストが通ることを確認する
+2. `stable`を対象としたプルリクエストを作成する
+3. プルリクエストをレビューして承認する
+4. 承認されたプルリクエストを`stable`にマージする
+5. `stable`上ですべてのテストが通ることを確認する
+6. `stable`上でタグを作成し、そのタグからリリースを作成する
 
 ## LICENSE
 

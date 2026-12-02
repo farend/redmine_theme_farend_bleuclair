@@ -37,12 +37,20 @@ $ git clone -b [version tag (e.g. v2.0.0)] https://github.com/farend/redmine_the
 
 If you cannot use Git, download the zip or tar.gz file from [Releases](https://github.com/farend/redmine_theme_farend_bleuclair/releases), extract it, and place it in the theme directory.
 
-#### For Redmine 6.0
+#### For Redmine 6.1, 7.0
 
-Clone from the `redmine6.0` tag and place it in the `themes/bleuclair` directory.
+Clone from the `v2.0.3` tag and place it in the `themes/bleuclair` directory.
 
 ```bash
-$ git clone -b redmine6.0 https://github.com/farend/redmine_theme_farend_bleuclair.git themes/bleuclair
+$ git clone -b v2.0.3 https://github.com/farend/redmine_theme_farend_bleuclair.git themes/bleuclair
+```
+
+#### For Redmine 6.0
+
+Clone from the `v1.1.1` tag and place it in the `themes/bleuclair` directory.
+
+```bash
+$ git clone -b v1.1.1 https://github.com/farend/redmine_theme_farend_bleuclair.git themes/bleuclair
 ```
 
 #### For Redmine 5.0, 5.1
@@ -71,6 +79,17 @@ $ npm run start:dev
 $ # debug
 $ npm run build
 ```
+
+## Releasing
+
+The `master` branch is used for development, and the `stable` branch is used for releases.
+
+1. Ensure all tests pass
+2. Create a pull request targeting `stable`
+3. Review and approve the pull request
+4. Merge the approved pull request into `stable`
+5. Ensure all tests pass on `stable`
+6. Create a tag on `stable`, then create a release from that tag
 
 ## LICENSE
 

@@ -36,6 +36,14 @@ $ git clone -b [バージョンのタグ（例: v2.0.0）] > https://github.com/
 
 Gitコマンドが利用できない場合は、[Releases](https://github.com/farend/redmine_theme_farend_bleuclair/releases) よりzipファイルまたはtar.gzファイルをダウンロードし、展開して配置してください。
 
+#### Redmine 6.1, 7.0 の場合
+
+`v2.0.3`タグから取得して `themes/bleuclair` ディレクトリに配置してください。
+
+```bash
+$ git clone -b v2.0.3 https://github.com/farend/redmine_theme_farend_bleuclair.git themes/bleuclair
+```
+
 #### Redmine 6.0 の場合
 
 `redmine6.0`タグから取得して `themes/bleuclair` ディレクトリに配置してください。
